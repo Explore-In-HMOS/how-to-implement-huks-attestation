@@ -1,4 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
+>
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/how-to-implement-huks-attestation/), or [browse all samples](https://explore-in-hmos.github.io/).
 
 # How to Implement HUKS Attestation
 This sample demonstrates how to integrate **Universal Keystore Kit** to implement a real device verification system using TEE(Trusted Execution Environment) and HUKS
